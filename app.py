@@ -11,4 +11,8 @@ st.caption("Regional Clothing | Sales Analytics")
 
 df = pd.read_csv("sales_data(1).csv")
 
+df["date"] = pd.to_datetime(df["date"])
+
+yesterday = df["date"].max()
+
 st.dataframe(df)
