@@ -9,7 +9,7 @@ st.set_page_config(
 st.title("CHIEMGAU STUDIO.")
 st.caption("Regional Clothing | Sales Analytics")
 
-df = pd.read_csv("sales_data(1).csv")
+df = pd.read_csv("sales_data.csv")
 
 df["date"] = pd.to_datetime(df["date"])
 
