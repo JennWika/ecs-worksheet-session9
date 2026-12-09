@@ -1,601 +1,551 @@
-order_id,order_date,category,region,quantity,unit_price,revenue
-1,2026-11-09,Electronics,North,1,110.12,110.12
-2,2026-11-09,Clothing,South,2,37.86,75.72
-3,2026-11-09,Electronics,East,1,213.49,213.49
-4,2026-11-09,Home,West,1,14.88,14.88
-5,2026-11-09,Electronics,South,2,185.59,371.18
-6,2026-11-09,Sports,North,2,116.47,232.94
-7,2026-11-09,Sports,West,2,83.59,167.18
-8,2026-11-09,Sports,East,1,36.15,36.15
-9,2026-11-09,Home,East,3,35.47,106.41
-10,2026-11-09,Clothing,East,1,30.19,30.19
-11,2026-11-09,Home,North,3,148.85,446.55
-12,2026-11-09,Beauty,East,1,42.63,42.63
-13,2026-11-09,Sports,North,4,22.91,91.64
-14,2026-11-09,Sports,East,3,104.59,313.77
-15,2026-11-09,Clothing,North,1,52.33,52.33
-16,2026-11-09,Beauty,North,2,13.27,26.54
-17,2026-11-09,Home,East,4,114.15,456.60
-18,2026-11-09,Beauty,South,3,34.10,102.30
-19,2026-11-09,Clothing,East,1,43.03,43.03
-20,2026-11-09,Sports,South,2,85.73,171.46
-21,2026-11-10,Home,North,3,114.85,344.55
-22,2026-11-10,Sports,South,2,63.13,126.26
-23,2026-11-10,Electronics,East,2,30.51,61.02
-24,2026-11-10,Beauty,West,4,26.93,107.72
-25,2026-11-10,Electronics,South,3,89.67,269.01
-26,2026-11-10,Home,West,4,33.40,133.60
-27,2026-11-10,Beauty,South,2,50.98,101.96
-28,2026-11-10,Sports,East,4,105.60,422.40
-29,2026-11-10,Home,East,2,32.66,65.32
-30,2026-11-10,Sports,West,1,17.71,17.71
-31,2026-11-10,Electronics,South,2,242.98,485.96
-32,2026-11-10,Home,North,4,72.52,290.08
-33,2026-11-10,Sports,West,3,100.64,301.92
-34,2026-11-10,Electronics,North,3,230.03,690.09
-35,2026-11-10,Beauty,North,3,40.61,121.83
-36,2026-11-10,Clothing,West,1,58.15,58.15
-37,2026-11-10,Sports,South,1,112.44,112.44
-38,2026-11-10,Beauty,South,2,35.63,71.26
-39,2026-11-10,Clothing,North,3,95.05,285.15
-40,2026-11-10,Electronics,North,3,120.76,362.28
-41,2026-11-11,Clothing,North,1,54.46,54.46
-42,2026-11-11,Sports,South,1,24.03,24.03
-43,2026-11-11,Home,East,1,134.61,134.61
-44,2026-11-11,Sports,West,2,31.03,62.06
-45,2026-11-11,Home,South,3,96.45,289.35
-46,2026-11-11,Sports,West,2,98.35,196.70
-47,2026-11-11,Clothing,East,4,76.18,304.72
-48,2026-11-11,Home,West,1,50.61,50.61
-49,2026-11-11,Clothing,North,3,18.44,55.32
-50,2026-11-11,Sports,South,2,11.17,22.34
-51,2026-11-11,Electronics,North,2,42.08,84.16
-52,2026-11-11,Electronics,East,1,188.47,188.47
-53,2026-11-11,Clothing,East,4,50.10,200.40
-54,2026-11-11,Sports,South,4,49.81,199.24
-55,2026-11-11,Home,West,2,25.45,50.90
-56,2026-11-11,Electronics,West,3,158.79,476.37
-57,2026-11-11,Home,West,1,120.32,120.32
-58,2026-11-11,Electronics,North,4,131.18,524.72
-59,2026-11-11,Electronics,South,2,82.32,164.64
-60,2026-11-11,Sports,West,2,79.12,158.24
-61,2026-11-12,Clothing,North,3,90.79,272.37
-62,2026-11-12,Clothing,South,1,87.60,87.60
-63,2026-11-12,Sports,East,1,18.28,18.28
-64,2026-11-12,Sports,West,1,25.28,25.28
-65,2026-11-12,Clothing,South,4,94.56,378.24
-66,2026-11-12,Home,South,4,19.60,78.40
-67,2026-11-12,Clothing,West,1,78.96,78.96
-68,2026-11-12,Beauty,West,3,39.65,118.95
-69,2026-11-12,Sports,West,2,41.11,82.22
-70,2026-11-12,Beauty,South,1,52.44,52.44
-71,2026-11-12,Sports,North,3,19.36,58.08
-72,2026-11-12,Electronics,West,2,38.63,77.26
-73,2026-11-12,Sports,North,2,21.22,42.44
-74,2026-11-12,Sports,North,2,76.15,152.30
-75,2026-11-12,Electronics,South,1,222.95,222.95
-76,2026-11-12,Electronics,West,3,105.44,316.32
-77,2026-11-12,Clothing,East,2,58.51,117.02
-78,2026-11-12,Home,South,3,84.91,254.73
-79,2026-11-12,Beauty,North,1,42.54,42.54
-80,2026-11-12,Sports,North,1,98.08,98.08
-81,2026-11-13,Clothing,North,3,36.70,110.10
-82,2026-11-13,Beauty,South,1,25.01,25.01
-83,2026-11-13,Beauty,East,3,17.92,53.76
-84,2026-11-13,Home,West,3,110.21,330.63
-85,2026-11-13,Sports,North,3,118.68,356.04
-86,2026-11-13,Electronics,South,3,57.82,173.46
-87,2026-11-13,Electronics,South,3,112.32,336.96
-88,2026-11-13,Sports,South,3,43.35,130.05
-89,2026-11-13,Beauty,West,3,9.16,27.48
-90,2026-11-13,Electronics,West,3,34.44,103.32
-91,2026-11-13,Electronics,East,2,228.76,457.52
-92,2026-11-13,Beauty,South,4,50.19,200.76
-93,2026-11-13,Home,North,1,22.32,22.32
-94,2026-11-13,Clothing,North,3,39.26,117.78
-95,2026-11-13,Home,South,1,60.50,60.50
-96,2026-11-13,Beauty,North,3,22.20,66.60
-97,2026-11-13,Clothing,North,3,81.58,244.74
-98,2026-11-13,Sports,South,2,36.62,73.24
-99,2026-11-13,Clothing,West,1,44.38,44.38
-100,2026-11-13,Beauty,West,2,26.85,53.70
-101,2026-11-14,Clothing,North,1,77.67,77.67
-102,2026-11-14,Electronics,South,4,92.88,371.52
-103,2026-11-14,Clothing,East,4,72.28,289.12
-104,2026-11-14,Beauty,West,2,23.26,46.52
-105,2026-11-14,Electronics,South,4,127.56,510.24
-106,2026-11-14,Beauty,North,3,33.76,101.28
-107,2026-11-14,Sports,West,3,14.52,43.56
-108,2026-11-14,Electronics,East,2,210.24,420.48
-109,2026-11-14,Beauty,North,1,53.87,53.87
-110,2026-11-14,Home,East,3,81.49,244.47
-111,2026-11-14,Sports,North,4,104.46,417.84
-112,2026-11-14,Clothing,East,1,86.44,86.44
-113,2026-11-14,Electronics,South,3,161.32,483.96
-114,2026-11-14,Electronics,East,3,237.37,712.11
-115,2026-11-14,Electronics,East,3,238.52,715.56
-116,2026-11-14,Home,East,4,124.23,496.92
-117,2026-11-14,Beauty,South,2,39.44,78.88
-118,2026-11-14,Home,South,3,76.53,229.59
-119,2026-11-14,Sports,North,3,57.00,171.00
-120,2026-11-14,Clothing,West,3,91.18,273.54
-121,2026-11-15,Home,North,4,120.69,482.76
-122,2026-11-15,Clothing,South,4,42.80,171.20
-123,2026-11-15,Electronics,East,3,188.90,566.70
-124,2026-11-15,Sports,West,3,25.30,75.90
-125,2026-11-15,Clothing,East,2,47.62,95.24
-126,2026-11-15,Clothing,North,1,55.11,55.11
-127,2026-11-15,Home,North,4,77.90,311.60
-128,2026-11-15,Sports,South,4,90.99,363.96
-129,2026-11-15,Home,South,2,117.48,234.96
-130,2026-11-15,Electronics,North,4,91.70,366.80
-131,2026-11-15,Clothing,West,1,55.82,55.82
-132,2026-11-15,Electronics,West,2,172.25,344.50
-133,2026-11-15,Sports,East,4,110.37,441.48
-134,2026-11-15,Sports,West,4,36.07,144.28
-135,2026-11-15,Home,West,3,133.17,399.51
-136,2026-11-15,Clothing,East,4,54.19,216.76
-137,2026-11-15,Beauty,West,1,28.40,28.40
-138,2026-11-15,Clothing,East,3,67.38,202.14
-139,2026-11-15,Sports,North,2,34.71,69.42
-140,2026-11-15,Clothing,West,2,50.05,100.10
-141,2026-11-16,Electronics,North,4,153.56,614.24
-142,2026-11-16,Beauty,South,4,39.06,156.24
-143,2026-11-16,Electronics,East,2,157.67,315.34
-144,2026-11-16,Home,West,1,135.43,135.43
-145,2026-11-16,Sports,West,4,10.96,43.84
-146,2026-11-16,Beauty,East,4,39.32,157.28
-147,2026-11-16,Sports,South,4,45.95,183.80
-148,2026-11-16,Beauty,West,4,7.37,29.48
-149,2026-11-16,Home,East,4,128.64,514.56
-150,2026-11-16,Clothing,West,2,19.41,38.82
-151,2026-11-16,Home,North,1,115.30,115.30
-152,2026-11-16,Home,South,4,39.77,159.08
-153,2026-11-16,Electronics,East,4,127.26,509.04
-154,2026-11-16,Clothing,West,3,70.29,210.87
-155,2026-11-16,Home,East,4,51.33,205.32
-156,2026-11-16,Electronics,West,1,196.75,196.75
-157,2026-11-16,Electronics,East,2,233.03,466.06
-158,2026-11-16,Electronics,North,1,101.02,101.02
-159,2026-11-16,Clothing,North,2,54.08,108.16
-160,2026-11-16,Clothing,West,1,50.71,50.71
-161,2026-11-17,Home,North,3,135.64,406.92
-162,2026-11-17,Beauty,South,2,54.63,109.26
-163,2026-11-17,Sports,East,1,36.83,36.83
-164,2026-11-17,Beauty,West,1,52.40,52.40
-165,2026-11-17,Electronics,East,4,149.97,599.88
-166,2026-11-17,Clothing,North,2,31.69,63.38
-167,2026-11-17,Beauty,North,1,33.44,33.44
-168,2026-11-17,Sports,West,3,21.29,63.87
-169,2026-11-17,Sports,East,1,78.82,78.82
-170,2026-11-17,Home,North,4,69.34,277.36
-171,2026-11-17,Home,South,4,38.85,155.40
-172,2026-11-17,Sports,East,4,86.16,344.64
-173,2026-11-17,Home,East,3,149.54,448.62
-174,2026-11-17,Clothing,North,3,88.85,266.55
-175,2026-11-17,Clothing,West,4,70.11,280.44
-176,2026-11-17,Electronics,West,3,79.58,238.74
-177,2026-11-17,Home,South,3,140.71,422.13
-178,2026-11-17,Beauty,East,3,53.83,161.49
-179,2026-11-17,Beauty,North,2,12.01,24.02
-180,2026-11-17,Clothing,West,4,54.37,217.48
-181,2026-11-18,Home,North,4,83.42,333.68
-182,2026-11-18,Electronics,South,1,116.41,116.41
-183,2026-11-18,Clothing,East,4,54.86,219.44
-184,2026-11-18,Beauty,West,3,43.76,131.28
-185,2026-11-18,Sports,East,4,100.17,400.68
-186,2026-11-18,Beauty,East,4,27.19,108.76
-187,2026-11-18,Beauty,East,2,14.88,29.76
-188,2026-11-18,Clothing,East,1,45.33,45.33
-189,2026-11-18,Clothing,South,4,60.30,241.20
-190,2026-11-18,Sports,East,1,41.80,41.80
-191,2026-11-18,Beauty,South,3,19.69,59.07
-192,2026-11-18,Beauty,North,2,27.47,54.94
-193,2026-11-18,Electronics,North,3,248.52,745.56
-194,2026-11-18,Clothing,West,1,17.00,17.00
-195,2026-11-18,Sports,East,4,88.43,353.72
-196,2026-11-18,Home,East,2,18.41,36.82
-197,2026-11-18,Beauty,West,1,10.35,10.35
-198,2026-11-18,Home,West,1,104.53,104.53
-199,2026-11-18,Electronics,South,2,204.43,408.86
-200,2026-11-18,Beauty,North,2,14.70,29.40
-201,2026-11-19,Sports,North,4,109.33,437.32
-202,2026-11-19,Sports,South,2,95.61,191.22
-203,2026-11-19,Home,East,4,82.53,330.12
-204,2026-11-19,Beauty,West,4,30.01,120.04
-205,2026-11-19,Sports,North,1,44.04,44.04
-206,2026-11-19,Clothing,East,1,40.73,40.73
-207,2026-11-19,Clothing,South,1,40.64,40.64
-208,2026-11-19,Electronics,West,4,245.89,983.56
-209,2026-11-19,Sports,West,3,15.34,46.02
-210,2026-11-19,Clothing,East,3,89.38,268.14
-211,2026-11-19,Electronics,South,3,224.81,674.43
-212,2026-11-19,Sports,South,4,28.80,115.20
-213,2026-11-19,Sports,South,2,53.52,107.04
-214,2026-11-19,Clothing,North,1,42.18,42.18
-215,2026-11-19,Beauty,East,4,15.18,60.72
-216,2026-11-19,Home,East,4,54.60,218.40
-217,2026-11-19,Sports,West,4,23.17,92.68
-218,2026-11-19,Sports,North,4,62.80,251.20
-219,2026-11-19,Sports,East,1,24.96,24.96
-220,2026-11-19,Clothing,North,3,21.59,64.77
-221,2026-11-20,Clothing,North,4,87.45,349.80
-222,2026-11-20,Beauty,South,2,52.95,105.90
-223,2026-11-20,Home,East,4,24.94,99.76
-224,2026-11-20,Home,West,3,76.90,230.70
-225,2026-11-20,Beauty,East,1,18.17,18.17
-226,2026-11-20,Beauty,West,4,28.61,114.44
-227,2026-11-20,Home,North,4,24.42,97.68
-228,2026-11-20,Beauty,East,3,14.49,43.47
-229,2026-11-20,Home,North,4,77.70,310.80
-230,2026-11-20,Electronics,South,3,224.02,672.06
-231,2026-11-20,Home,West,1,43.35,43.35
-232,2026-11-20,Beauty,South,3,40.89,122.67
-233,2026-11-20,Home,North,1,113.22,113.22
-234,2026-11-20,Sports,South,2,60.91,121.82
-235,2026-11-20,Sports,North,4,25.27,101.08
-236,2026-11-20,Clothing,North,4,34.24,136.96
-237,2026-11-20,Clothing,West,3,98.37,295.11
-238,2026-11-20,Beauty,West,4,43.68,174.72
-239,2026-11-20,Clothing,West,2,77.84,155.68
-240,2026-11-20,Clothing,South,1,60.26,60.26
-241,2026-11-21,Home,North,3,139.05,417.15
-242,2026-11-21,Sports,South,3,10.42,31.26
-243,2026-11-21,Beauty,East,3,53.08,159.24
-244,2026-11-21,Sports,West,4,34.34,137.36
-245,2026-11-21,Home,West,3,64.46,193.38
-246,2026-11-21,Sports,West,4,62.72,250.88
-247,2026-11-21,Clothing,South,4,53.26,213.04
-248,2026-11-21,Home,North,3,132.01,396.03
-249,2026-11-21,Home,West,4,118.73,474.92
-250,2026-11-21,Clothing,West,1,35.68,35.68
-251,2026-11-21,Sports,East,1,82.13,82.13
-252,2026-11-21,Electronics,West,1,67.23,67.23
-253,2026-11-21,Home,South,1,86.92,86.92
-254,2026-11-21,Beauty,East,4,58.23,232.92
-255,2026-11-21,Electronics,East,4,123.76,495.04
-256,2026-11-21,Home,North,1,48.46,48.46
-257,2026-11-21,Beauty,South,1,40.55,40.55
-258,2026-11-21,Electronics,North,4,74.51,298.04
-259,2026-11-21,Beauty,North,1,31.57,31.57
-260,2026-11-21,Electronics,East,3,142.82,428.46
-261,2026-11-22,Home,North,2,50.00,100.00
-262,2026-11-22,Sports,South,4,102.72,410.88
-263,2026-11-22,Clothing,East,2,43.68,87.36
-264,2026-11-22,Electronics,West,4,223.06,892.24
-265,2026-11-22,Clothing,West,2,53.04,106.08
-266,2026-11-22,Home,East,4,51.83,207.32
-267,2026-11-22,Electronics,West,3,242.03,726.09
-268,2026-11-22,Sports,South,1,82.37,82.37
-269,2026-11-22,Beauty,East,4,25.48,101.92
-270,2026-11-22,Home,East,2,73.02,146.04
-271,2026-11-22,Home,North,2,72.48,144.96
-272,2026-11-22,Sports,East,3,58.37,175.11
-273,2026-11-22,Electronics,West,3,22.65,67.95
-274,2026-11-22,Sports,North,4,56.89,227.56
-275,2026-11-22,Clothing,East,2,46.15,92.30
-276,2026-11-22,Sports,East,2,112.93,225.86
-277,2026-11-22,Electronics,North,3,164.44,493.32
-278,2026-11-22,Electronics,East,2,49.53,99.06
-279,2026-11-22,Beauty,East,4,19.38,77.52
-280,2026-11-22,Clothing,South,3,97.21,291.63
-281,2026-11-23,Beauty,North,2,26.05,52.10
-282,2026-11-23,Home,South,3,132.31,396.93
-283,2026-11-23,Beauty,East,1,43.36,43.36
-284,2026-11-23,Electronics,West,2,93.92,187.84
-285,2026-11-23,Home,East,1,139.54,139.54
-286,2026-11-23,Home,North,3,97.91,293.73
-287,2026-11-23,Electronics,West,3,240.47,721.41
-288,2026-11-23,Beauty,West,3,13.87,41.61
-289,2026-11-23,Clothing,West,1,68.74,68.74
-290,2026-11-23,Sports,South,1,114.10,114.10
-291,2026-11-23,Home,East,4,29.11,116.44
-292,2026-11-23,Clothing,North,1,64.86,64.86
-293,2026-11-23,Home,North,1,48.46,48.46
-294,2026-11-23,Sports,South,4,84.32,337.28
-295,2026-11-23,Beauty,West,2,38.98,77.96
-296,2026-11-23,Electronics,West,4,111.66,446.64
-297,2026-11-23,Electronics,East,2,165.28,330.56
-298,2026-11-23,Home,South,3,26.27,78.81
-299,2026-11-23,Beauty,East,1,37.61,37.61
-300,2026-11-23,Beauty,South,1,42.25,42.25
-301,2026-11-24,Electronics,North,2,230.27,460.54
-302,2026-11-24,Sports,South,1,18.28,18.28
-303,2026-11-24,Beauty,East,2,15.31,30.62
-304,2026-11-24,Sports,West,2,21.24,42.48
-305,2026-11-24,Sports,South,2,48.17,96.34
-306,2026-11-24,Beauty,South,1,27.71,27.71
-307,2026-11-24,Clothing,South,3,43.58,130.74
-308,2026-11-24,Electronics,North,2,24.86,49.72
-309,2026-11-24,Beauty,South,3,6.29,18.87
-310,2026-11-24,Clothing,East,1,35.76,35.76
-311,2026-11-24,Home,North,1,88.02,88.02
-312,2026-11-24,Home,East,1,84.05,84.05
-313,2026-11-24,Sports,South,1,117.95,117.95
-314,2026-11-24,Sports,East,4,115.40,461.60
-315,2026-11-24,Electronics,North,4,151.60,606.40
-316,2026-11-24,Home,North,4,126.71,506.84
-317,2026-11-24,Home,North,1,62.77,62.77
-318,2026-11-24,Sports,South,1,30.67,30.67
-319,2026-11-24,Beauty,East,4,53.93,215.72
-320,2026-11-24,Sports,East,4,92.82,371.28
-321,2026-11-25,Sports,North,4,26.24,104.96
-322,2026-11-25,Electronics,South,2,160.92,321.84
-323,2026-11-25,Home,East,2,77.79,155.58
-324,2026-11-25,Beauty,West,4,37.66,150.64
-325,2026-11-25,Home,North,3,79.92,239.76
-326,2026-11-25,Beauty,East,3,17.50,52.50
-327,2026-11-25,Home,North,1,146.27,146.27
-328,2026-11-25,Electronics,North,4,51.64,206.56
-329,2026-11-25,Beauty,South,1,53.04,53.04
-330,2026-11-25,Sports,East,1,77.30,77.30
-331,2026-11-25,Beauty,West,1,28.56,28.56
-332,2026-11-25,Sports,East,3,26.97,80.91
-333,2026-11-25,Sports,South,2,117.59,235.18
-334,2026-11-25,Home,South,1,67.36,67.36
-335,2026-11-25,Sports,East,1,55.64,55.64
-336,2026-11-25,Sports,South,4,101.90,407.60
-337,2026-11-25,Sports,North,3,14.74,44.22
-338,2026-11-25,Clothing,East,3,70.67,212.01
-339,2026-11-25,Beauty,North,2,16.73,33.46
-340,2026-11-25,Sports,West,1,33.24,33.24
-341,2026-11-26,Electronics,North,1,193.82,193.82
-342,2026-11-26,Clothing,South,4,83.78,335.12
-343,2026-11-26,Home,East,3,35.78,107.34
-344,2026-11-26,Beauty,West,3,31.57,94.71
-345,2026-11-26,Sports,North,1,35.49,35.49
-346,2026-11-26,Clothing,North,1,59.58,59.58
-347,2026-11-26,Home,West,4,109.46,437.84
-348,2026-11-26,Home,West,3,45.31,135.93
-349,2026-11-26,Sports,North,3,80.43,241.29
-350,2026-11-26,Electronics,East,4,192.66,770.64
-351,2026-11-26,Beauty,North,2,37.37,74.74
-352,2026-11-26,Sports,North,1,43.49,43.49
-353,2026-11-26,Beauty,South,2,25.93,51.86
-354,2026-11-26,Beauty,East,1,5.63,5.63
-355,2026-11-26,Home,West,2,31.16,62.32
-356,2026-11-26,Home,South,3,21.80,65.40
-357,2026-11-26,Home,North,4,13.07,52.28
-358,2026-11-26,Home,North,3,104.33,312.99
-359,2026-11-26,Home,West,4,57.43,229.72
-360,2026-11-26,Electronics,West,1,126.42,126.42
-361,2026-11-27,Clothing,North,4,74.28,297.12
-362,2026-11-27,Electronics,South,4,54.68,218.72
-363,2026-11-27,Clothing,East,4,80.60,322.40
-364,2026-11-27,Sports,West,1,74.84,74.84
-365,2026-11-27,Beauty,East,2,32.28,64.56
-366,2026-11-27,Clothing,North,1,98.55,98.55
-367,2026-11-27,Clothing,East,3,39.19,117.57
-368,2026-11-27,Clothing,North,2,56.93,113.86
-369,2026-11-27,Clothing,South,2,27.34,54.68
-370,2026-11-27,Clothing,West,4,88.54,354.16
-371,2026-11-27,Sports,East,3,34.73,104.19
-372,2026-11-27,Home,North,4,82.45,329.80
-373,2026-11-27,Beauty,East,1,33.83,33.83
-374,2026-11-27,Sports,North,3,85.65,256.95
-375,2026-11-27,Home,North,1,70.41,70.41
-376,2026-11-27,Beauty,North,1,55.38,55.38
-377,2026-11-27,Sports,West,4,105.08,420.32
-378,2026-11-27,Sports,North,4,103.66,414.64
-379,2026-11-27,Clothing,East,4,97.14,388.56
-380,2026-11-27,Clothing,North,4,31.95,127.80
-381,2026-11-28,Beauty,North,1,46.33,46.33
-382,2026-11-28,Clothing,South,1,55.59,55.59
-383,2026-11-28,Home,East,4,95.86,383.44
-384,2026-11-28,Sports,West,2,69.62,139.24
-385,2026-11-28,Beauty,East,4,38.48,153.92
-386,2026-11-28,Beauty,North,3,10.39,31.17
-387,2026-11-28,Beauty,North,4,28.27,113.08
-388,2026-11-28,Beauty,South,3,11.67,35.01
-389,2026-11-28,Sports,South,3,60.82,182.46
-390,2026-11-28,Home,South,1,60.72,60.72
-391,2026-11-28,Sports,West,3,30.93,92.79
-392,2026-11-28,Sports,North,4,93.31,373.24
-393,2026-11-28,Beauty,North,3,30.30,90.90
-394,2026-11-28,Clothing,South,3,94.67,284.01
-395,2026-11-28,Clothing,South,2,40.38,80.76
-396,2026-11-28,Electronics,East,1,186.35,186.35
-397,2026-11-28,Sports,North,3,111.25,333.75
-398,2026-11-28,Clothing,West,2,41.58,83.16
-399,2026-11-28,Clothing,South,4,22.15,88.60
-400,2026-11-28,Home,East,2,82.77,165.54
-401,2026-11-29,Sports,North,3,83.55,250.65
-402,2026-11-29,Clothing,South,2,65.70,131.40
-403,2026-11-29,Home,East,2,70.26,140.52
-404,2026-11-29,Sports,West,4,85.64,342.56
-405,2026-11-29,Beauty,West,4,18.27,73.08
-406,2026-11-29,Clothing,South,3,23.54,70.62
-407,2026-11-29,Home,East,1,126.55,126.55
-408,2026-11-29,Sports,North,3,23.74,71.22
-409,2026-11-29,Clothing,East,4,99.10,396.40
-410,2026-11-29,Clothing,West,1,51.37,51.37
-411,2026-11-29,Home,East,1,77.97,77.97
-412,2026-11-29,Electronics,West,3,97.25,291.75
-413,2026-11-29,Home,North,3,46.78,140.34
-414,2026-11-29,Electronics,East,1,232.97,232.97
-415,2026-11-29,Beauty,South,2,8.13,16.26
-416,2026-11-29,Beauty,West,2,43.42,86.84
-417,2026-11-29,Home,North,1,13.11,13.11
-418,2026-11-29,Beauty,South,2,49.95,99.90
-419,2026-11-29,Sports,West,1,57.20,57.20
-420,2026-11-29,Clothing,East,1,22.82,22.82
-421,2026-11-30,Clothing,North,4,89.89,359.56
-422,2026-11-30,Electronics,South,1,183.78,183.78
-423,2026-11-30,Sports,East,1,113.53,113.53
-424,2026-11-30,Sports,West,2,33.52,67.04
-425,2026-11-30,Beauty,West,1,55.36,55.36
-426,2026-11-30,Beauty,South,4,20.34,81.36
-427,2026-11-30,Electronics,East,1,192.37,192.37
-428,2026-11-30,Sports,North,4,87.02,348.08
-429,2026-11-30,Electronics,West,3,103.11,309.33
-430,2026-11-30,Electronics,East,1,132.98,132.98
-431,2026-11-30,Clothing,North,3,36.85,110.55
-432,2026-11-30,Electronics,East,3,230.63,691.89
-433,2026-11-30,Clothing,West,4,44.86,179.44
-434,2026-11-30,Clothing,North,4,21.05,84.20
-435,2026-11-30,Beauty,South,1,21.34,21.34
-436,2026-11-30,Electronics,East,3,188.88,566.64
-437,2026-11-30,Home,West,3,15.99,47.97
-438,2026-11-30,Clothing,East,3,22.83,68.49
-439,2026-11-30,Beauty,East,1,35.14,35.14
-440,2026-11-30,Home,West,4,73.34,293.36
-441,2026-12-01,Beauty,North,2,45.64,91.28
-442,2026-12-01,Home,South,3,140.62,421.86
-443,2026-12-01,Sports,East,3,23.53,70.59
-444,2026-12-01,Home,West,1,80.55,80.55
-445,2026-12-01,Sports,South,3,62.62,187.86
-446,2026-12-01,Electronics,North,3,236.57,709.71
-447,2026-12-01,Beauty,East,4,54.36,217.44
-448,2026-12-01,Home,South,4,67.59,270.36
-449,2026-12-01,Home,North,3,110.73,332.19
-450,2026-12-01,Home,East,1,22.29,22.29
-451,2026-12-01,Home,East,2,15.10,30.20
-452,2026-12-01,Clothing,West,1,35.68,35.68
-453,2026-12-01,Electronics,South,3,138.66,415.98
-454,2026-12-01,Home,North,2,121.25,242.50
-455,2026-12-01,Home,East,3,82.73,248.19
-456,2026-12-01,Electronics,South,3,150.42,451.26
-457,2026-12-01,Beauty,East,2,14.29,28.58
-458,2026-12-01,Electronics,South,4,189.65,758.60
-459,2026-12-01,Home,North,3,136.97,410.91
-460,2026-12-01,Beauty,West,2,55.12,110.24
-461,2026-12-02,Beauty,North,4,21.39,85.56
-462,2026-12-02,Electronics,South,2,44.26,88.52
-463,2026-12-02,Home,East,2,126.87,253.74
-464,2026-12-02,Home,West,1,142.79,142.79
-465,2026-12-02,Beauty,East,1,50.05,50.05
-466,2026-12-02,Sports,East,3,35.80,107.40
-467,2026-12-02,Clothing,East,2,34.88,69.76
-468,2026-12-02,Clothing,South,2,95.94,191.88
-469,2026-12-02,Electronics,East,3,173.15,519.45
-470,2026-12-02,Sports,South,1,20.77,20.77
-471,2026-12-02,Beauty,West,4,48.06,192.24
-472,2026-12-02,Home,West,1,30.53,30.53
-473,2026-12-02,Beauty,North,4,43.16,172.64
-474,2026-12-02,Sports,East,2,100.32,200.64
-475,2026-12-02,Sports,South,2,80.88,161.76
-476,2026-12-02,Sports,North,1,94.88,94.88
-477,2026-12-02,Clothing,East,2,41.53,83.06
-478,2026-12-02,Beauty,South,3,47.50,142.50
-479,2026-12-02,Beauty,North,3,21.08,63.24
-480,2026-12-02,Sports,East,2,112.40,224.80
-481,2026-12-03,Beauty,North,1,46.17,46.17
-482,2026-12-03,Clothing,South,2,43.04,86.08
-483,2026-12-03,Sports,East,3,102.34,307.02
-484,2026-12-03,Electronics,West,1,46.61,46.61
-485,2026-12-03,Electronics,East,2,207.47,414.94
-486,2026-12-03,Home,North,4,112.75,451.00
-487,2026-12-03,Sports,East,3,89.12,267.36
-488,2026-12-03,Clothing,West,3,89.30,267.90
-489,2026-12-03,Electronics,North,2,164.04,328.08
-490,2026-12-03,Home,West,4,43.42,173.68
-491,2026-12-03,Beauty,South,3,31.15,93.45
-492,2026-12-03,Beauty,West,2,35.35,70.70
-493,2026-12-03,Sports,North,3,49.60,148.80
-494,2026-12-03,Home,North,3,83.66,250.98
-495,2026-12-03,Clothing,South,1,23.29,23.29
-496,2026-12-03,Beauty,West,4,25.33,101.32
-497,2026-12-03,Clothing,East,3,46.10,138.30
-498,2026-12-03,Clothing,West,4,96.71,386.84
-499,2026-12-03,Beauty,West,1,12.37,12.37
-500,2026-12-03,Home,West,2,45.24,90.48
-501,2026-12-04,Sports,North,3,17.97,53.91
-502,2026-12-04,Electronics,South,3,182.16,546.48
-503,2026-12-04,Sports,East,4,56.81,227.24
-504,2026-12-04,Sports,West,1,27.61,27.61
-505,2026-12-04,Home,South,3,129.19,387.57
-506,2026-12-04,Beauty,West,3,8.70,26.10
-507,2026-12-04,Home,North,2,69.39,138.78
-508,2026-12-04,Sports,East,1,73.29,73.29
-509,2026-12-04,Sports,West,3,112.11,336.33
-510,2026-12-04,Sports,North,2,25.84,51.68
-511,2026-12-04,Home,East,3,101.39,304.17
-512,2026-12-04,Beauty,South,2,54.35,108.70
-513,2026-12-04,Sports,West,1,17.42,17.42
-514,2026-12-04,Electronics,South,3,175.23,525.69
-515,2026-12-04,Sports,West,2,109.32,218.64
-516,2026-12-04,Sports,South,3,110.44,331.32
-517,2026-12-04,Beauty,South,4,55.50,222.00
-518,2026-12-04,Beauty,East,4,51.11,204.44
-519,2026-12-04,Beauty,West,1,35.17,35.17
-520,2026-12-04,Beauty,North,4,52.81,211.24
-521,2026-12-05,Beauty,North,1,53.89,53.89
-522,2026-12-05,Home,South,3,117.41,352.23
-523,2026-12-05,Sports,East,2,18.41,36.82
-524,2026-12-05,Sports,West,4,37.93,151.72
-525,2026-12-05,Sports,West,2,49.68,99.36
-526,2026-12-05,Electronics,North,2,26.20,52.40
-527,2026-12-05,Home,East,4,34.81,139.24
-528,2026-12-05,Home,South,4,92.21,368.84
-529,2026-12-05,Sports,West,1,32.62,32.62
-530,2026-12-05,Sports,South,3,118.49,355.47
-531,2026-12-05,Home,West,3,38.37,115.11
-532,2026-12-05,Home,East,3,120.73,362.19
-533,2026-12-05,Beauty,West,2,25.19,50.38
-534,2026-12-05,Beauty,East,2,29.38,58.76
-535,2026-12-05,Beauty,South,4,30.97,123.88
-536,2026-12-05,Home,East,3,57.15,171.45
-537,2026-12-05,Electronics,West,4,133.09,532.36
-538,2026-12-05,Clothing,East,1,62.12,62.12
-539,2026-12-05,Electronics,East,4,234.94,939.76
-540,2026-12-05,Beauty,West,2,21.55,43.10
-541,2026-12-06,Sports,North,3,102.08,306.24
-542,2026-12-06,Beauty,South,2,13.94,27.88
-543,2026-12-06,Sports,East,2,49.72,99.44
-544,2026-12-06,Electronics,West,2,229.04,458.08
-545,2026-12-06,Clothing,North,1,82.71,82.71
-546,2026-12-06,Beauty,West,1,16.26,16.26
-547,2026-12-06,Electronics,South,4,233.93,935.72
-548,2026-12-06,Home,West,2,133.84,267.68
-549,2026-12-06,Beauty,East,3,57.91,173.73
-550,2026-12-06,Electronics,North,2,195.35,390.70
-551,2026-12-06,Electronics,South,4,77.60,310.40
-552,2026-12-06,Electronics,West,4,81.05,324.20
-553,2026-12-06,Beauty,North,1,29.44,29.44
-554,2026-12-06,Sports,North,3,56.62,169.86
-555,2026-12-06,Home,West,2,149.43,298.86
-556,2026-12-06,Sports,West,3,41.59,124.77
-557,2026-12-06,Electronics,East,2,170.37,340.74
-558,2026-12-06,Beauty,South,1,32.61,32.61
-559,2026-12-06,Beauty,South,2,55.04,110.08
-560,2026-12-06,Home,West,3,24.21,72.63
-561,2026-12-07,Home,North,1,40.27,40.27
-562,2026-12-07,Clothing,South,4,68.01,272.04
-563,2026-12-07,Clothing,East,1,57.72,57.72
-564,2026-12-07,Home,West,2,83.19,166.38
-565,2026-12-07,Beauty,East,3,52.71,158.13
-566,2026-12-07,Sports,North,3,117.09,351.27
-567,2026-12-07,Beauty,South,1,59.70,59.70
-568,2026-12-07,Electronics,West,3,72.33,216.99
-569,2026-12-07,Home,East,1,114.64,114.64
-570,2026-12-07,Beauty,East,2,22.95,45.90
-571,2026-12-07,Clothing,West,2,89.54,179.08
-572,2026-12-07,Sports,East,4,99.98,399.92
-573,2026-12-07,Home,South,2,121.46,242.92
-574,2026-12-07,Sports,North,4,96.53,386.12
-575,2026-12-07,Beauty,North,1,10.05,10.05
-576,2026-12-07,Sports,South,2,36.95,73.90
-577,2026-12-07,Beauty,West,1,21.82,21.82
-578,2026-12-07,Sports,West,1,93.61,93.61
-579,2026-12-07,Home,North,4,31.61,126.44
-580,2026-12-07,Sports,West,4,102.39,409.56
-581,2026-12-08,Electronics,North,4,240.45,961.80
-582,2026-12-08,Beauty,South,1,37.43,37.43
-583,2026-12-08,Beauty,East,1,22.85,22.85
-584,2026-12-08,Sports,West,1,17.42,17.42
-585,2026-12-08,Home,East,1,98.66,98.66
-586,2026-12-08,Electronics,North,4,30.39,121.56
-587,2026-12-08,Beauty,West,2,16.09,32.18
-588,2026-12-08,Home,East,4,83.48,333.92
-589,2026-12-08,Home,West,1,121.85,121.85
-590,2026-12-08,Sports,South,3,29.43,88.29
-591,2026-12-08,Clothing,West,2,51.48,102.96
-592,2026-12-08,Electronics,North,3,171.71,515.13
-593,2026-12-08,Sports,West,4,47.62,190.48
-594,2026-12-08,Clothing,West,3,40.41,121.23
-595,2026-12-08,Beauty,South,1,7.63,7.63
-596,2026-12-08,Home,North,2,43.76,87.52
-597,2026-12-08,Electronics,North,1,166.28,166.28
-598,2026-12-08,Sports,North,2,17.24,34.48
-599,2026-12-08,Home,West,2,98.43,196.86
-600,2026-12-08,Clothing,North,2,97.55,195.10
+order_id,date,region,category,product,quantity,unit_price,revenue
+ORD-0001,2026-11-09,Ruhpolding,Tops,Longsleeve,1,29.99,29.99
+ORD-0002,2026-11-09,Traunreut,Tops,Longsleeve,1,29.99,29.99
+ORD-0003,2026-11-09,Traunreut,Tops,Longsleeve,1,29.99,29.99
+ORD-0004,2026-11-09,Seeon-Seebruck,Knitwear,Cardigan,1,69.99,69.99
+ORD-0005,2026-11-09,Übersee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0006,2026-11-09,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0007,2026-11-09,Seeon-Seebruck,Accessories,Beanie,1,19.99,19.99
+ORD-0008,2026-11-09,Traunstein,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0009,2026-11-09,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0010,2026-11-09,Ruhpolding,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0011,2026-11-09,Traunstein,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0012,2026-11-09,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0013,2026-11-09,Übersee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0014,2026-11-09,Prien am Chiemsee,Tops,Blouse,2,39.99,79.98
+ORD-0015,2026-11-09,Ruhpolding,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0016,2026-11-09,Prien am Chiemsee,Tops,Blouse,2,39.99,79.98
+ORD-0017,2026-11-09,Ruhpolding,Knitwear,Cardigan,1,69.99,69.99
+ORD-0018,2026-11-09,Traunstein,Tops,Longsleeve,2,29.99,59.98
+ORD-0019,2026-11-09,Prien am Chiemsee,Accessories,Socks,1,9.99,9.99
+ORD-0020,2026-11-10,Grassau,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0021,2026-11-10,Grassau,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0022,2026-11-10,Grassau,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0023,2026-11-10,Traunreut,Tops,Longsleeve,1,29.99,29.99
+ORD-0024,2026-11-10,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0025,2026-11-10,Grassau,Knitwear,Cardigan,1,69.99,69.99
+ORD-0026,2026-11-10,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0027,2026-11-10,Übersee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0028,2026-11-10,Ruhpolding,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0029,2026-11-10,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0030,2026-11-11,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0031,2026-11-11,Übersee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0032,2026-11-11,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0033,2026-11-11,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0034,2026-11-11,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0035,2026-11-11,Übersee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0036,2026-11-11,Prien am Chiemsee,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0037,2026-11-11,Traunreut,Knitwear,Cardigan,1,69.99,69.99
+ORD-0038,2026-11-11,Ruhpolding,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0039,2026-11-11,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0040,2026-11-11,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0041,2026-11-11,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0042,2026-11-11,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0043,2026-11-11,Traunstein,Tops,Blouse,2,39.99,79.98
+ORD-0044,2026-11-11,Ruhpolding,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0045,2026-11-11,Prien am Chiemsee,Dresses & Skirts,Midi Dress,2,69.99,139.98
+ORD-0046,2026-11-11,Seeon-Seebruck,Accessories,Belt,2,24.99,49.98
+ORD-0047,2026-11-11,Seeon-Seebruck,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0048,2026-11-11,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0049,2026-11-12,Traunstein,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0050,2026-11-12,Traunreut,Tops,Longsleeve,1,29.99,29.99
+ORD-0051,2026-11-12,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0052,2026-11-12,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0053,2026-11-12,Chieming,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0054,2026-11-12,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0055,2026-11-12,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0056,2026-11-12,Chieming,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0057,2026-11-12,Ruhpolding,Knitwear,Cardigan,1,69.99,69.99
+ORD-0058,2026-11-12,Traunreut,Accessories,Socks,1,9.99,9.99
+ORD-0059,2026-11-12,Traunstein,Accessories,Belt,1,24.99,24.99
+ORD-0060,2026-11-12,Traunreut,Tops,Blouse,2,39.99,79.98
+ORD-0061,2026-11-12,Übersee,Accessories,Belt,1,24.99,24.99
+ORD-0062,2026-11-12,Chieming,Tops,Blouse,1,39.99,39.99
+ORD-0063,2026-11-12,Grassau,Tops,Blouse,1,39.99,39.99
+ORD-0064,2026-11-12,Prien am Chiemsee,Accessories,Socks,1,9.99,9.99
+ORD-0065,2026-11-12,Ruhpolding,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0066,2026-11-13,Traunreut,Knitwear,Cardigan,2,69.99,139.98
+ORD-0067,2026-11-13,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0068,2026-11-13,Traunstein,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0069,2026-11-13,Traunstein,Accessories,Socks,1,9.99,9.99
+ORD-0070,2026-11-13,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0071,2026-11-13,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0072,2026-11-13,Seeon-Seebruck,Accessories,Socks,1,9.99,9.99
+ORD-0073,2026-11-13,Prien am Chiemsee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0074,2026-11-13,Seeon-Seebruck,Tops,Longsleeve,1,29.99,29.99
+ORD-0075,2026-11-13,Ruhpolding,Accessories,Socks,2,9.99,19.98
+ORD-0076,2026-11-13,Übersee,Tops,Blouse,1,39.99,39.99
+ORD-0077,2026-11-13,Prien am Chiemsee,Knitwear,Cardigan,3,69.99,209.97
+ORD-0078,2026-11-13,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0079,2026-11-13,Prien am Chiemsee,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0080,2026-11-13,Übersee,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0081,2026-11-13,Prien am Chiemsee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0082,2026-11-13,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0083,2026-11-13,Übersee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0084,2026-11-13,Seeon-Seebruck,Knitwear,Cardigan,2,69.99,139.98
+ORD-0085,2026-11-14,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0086,2026-11-14,Chieming,Tops,Blouse,1,39.99,39.99
+ORD-0087,2026-11-14,Ruhpolding,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0088,2026-11-14,Seeon-Seebruck,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0089,2026-11-14,Traunreut,Knitwear,Knitted Sweater,2,59.99,119.98
+ORD-0090,2026-11-14,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0091,2026-11-14,Übersee,Accessories,Scarf,1,29.99,29.99
+ORD-0092,2026-11-14,Ruhpolding,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0093,2026-11-14,Prien am Chiemsee,Dresses & Skirts,Midi Skirt,2,49.99,99.98
+ORD-0094,2026-11-14,Traunreut,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0095,2026-11-14,Ruhpolding,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0096,2026-11-14,Prien am Chiemsee,Accessories,Scarf,1,29.99,29.99
+ORD-0097,2026-11-14,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0098,2026-11-14,Traunstein,Tops,Longsleeve,2,29.99,59.98
+ORD-0099,2026-11-14,Prien am Chiemsee,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0100,2026-11-14,Grassau,Knitwear,Cardigan,1,69.99,69.99
+ORD-0101,2026-11-14,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0102,2026-11-14,Traunstein,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0103,2026-11-14,Ruhpolding,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0104,2026-11-14,Ruhpolding,Accessories,Socks,2,9.99,19.98
+ORD-0105,2026-11-14,Seeon-Seebruck,Tops,Longsleeve,2,29.99,59.98
+ORD-0106,2026-11-14,Traunreut,Knitwear,Cardigan,1,69.99,69.99
+ORD-0107,2026-11-14,Traunstein,Knitwear,Cardigan,2,69.99,139.98
+ORD-0108,2026-11-15,Seeon-Seebruck,Knitwear,Cardigan,1,69.99,69.99
+ORD-0109,2026-11-15,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0110,2026-11-15,Übersee,Accessories,Beanie,2,19.99,39.98
+ORD-0111,2026-11-15,Traunstein,Dresses & Skirts,Knitted Dress,2,79.99,159.98
+ORD-0112,2026-11-15,Ruhpolding,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0113,2026-11-15,Ruhpolding,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0114,2026-11-15,Ruhpolding,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0115,2026-11-15,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0116,2026-11-15,Prien am Chiemsee,Tops,Longsleeve,1,29.99,29.99
+ORD-0117,2026-11-15,Prien am Chiemsee,Tops,Blouse,2,39.99,79.98
+ORD-0118,2026-11-15,Prien am Chiemsee,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0119,2026-11-15,Prien am Chiemsee,Dresses & Skirts,Knitted Dress,3,79.99,239.97
+ORD-0120,2026-11-15,Traunstein,Accessories,Beanie,1,19.99,19.99
+ORD-0121,2026-11-15,Übersee,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0122,2026-11-15,Prien am Chiemsee,Accessories,Belt,1,24.99,24.99
+ORD-0123,2026-11-15,Ruhpolding,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0124,2026-11-15,Ruhpolding,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0125,2026-11-15,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0126,2026-11-16,Traunstein,Accessories,Belt,2,24.99,49.98
+ORD-0127,2026-11-16,Prien am Chiemsee,Tops,Longsleeve,2,29.99,59.98
+ORD-0128,2026-11-16,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0129,2026-11-16,Chieming,Accessories,Beanie,1,19.99,19.99
+ORD-0130,2026-11-16,Seeon-Seebruck,Tops,Longsleeve,1,29.99,29.99
+ORD-0131,2026-11-16,Übersee,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0132,2026-11-16,Grassau,Tops,Longsleeve,1,29.99,29.99
+ORD-0133,2026-11-16,Prien am Chiemsee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0134,2026-11-16,Traunstein,Knitwear,Knitted Sweater,2,59.99,119.98
+ORD-0135,2026-11-16,Ruhpolding,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0136,2026-11-16,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0137,2026-11-16,Traunstein,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0138,2026-11-16,Prien am Chiemsee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0139,2026-11-16,Übersee,Accessories,Scarf,1,29.99,29.99
+ORD-0140,2026-11-16,Traunstein,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0141,2026-11-16,Grassau,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0142,2026-11-16,Grassau,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0143,2026-11-16,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0144,2026-11-16,Traunstein,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0145,2026-11-16,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0146,2026-11-16,Traunreut,Tops,Longsleeve,2,29.99,59.98
+ORD-0147,2026-11-16,Ruhpolding,Tops,Blouse,1,39.99,39.99
+ORD-0148,2026-11-16,Traunreut,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0149,2026-11-16,Grassau,Accessories,Beanie,4,19.99,79.96
+ORD-0150,2026-11-17,Chieming,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0151,2026-11-17,Traunstein,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0152,2026-11-17,Traunreut,Tops,Blouse,1,39.99,39.99
+ORD-0153,2026-11-17,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0154,2026-11-17,Traunstein,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0155,2026-11-17,Traunstein,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0156,2026-11-17,Grassau,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0157,2026-11-17,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0158,2026-11-17,Ruhpolding,Outerwear,Puffer Jacket,3,119.99,359.97
+ORD-0159,2026-11-17,Traunstein,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0160,2026-11-17,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0161,2026-11-17,Ruhpolding,Tops,Blouse,1,39.99,39.99
+ORD-0162,2026-11-17,Prien am Chiemsee,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0163,2026-11-17,Ruhpolding,Accessories,Beanie,3,19.99,59.97
+ORD-0164,2026-11-17,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0165,2026-11-17,Traunreut,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0166,2026-11-17,Grassau,Tops,Longsleeve,1,29.99,29.99
+ORD-0167,2026-11-17,Ruhpolding,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0168,2026-11-18,Prien am Chiemsee,Tops,Blouse,2,39.99,79.98
+ORD-0169,2026-11-18,Chieming,Tops,Blouse,2,39.99,79.98
+ORD-0170,2026-11-18,Traunreut,Knitwear,Knitted Sweater,2,59.99,119.98
+ORD-0171,2026-11-18,Seeon-Seebruck,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0172,2026-11-18,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0173,2026-11-18,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0174,2026-11-18,Traunstein,Accessories,Beanie,2,19.99,39.98
+ORD-0175,2026-11-18,Prien am Chiemsee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0176,2026-11-18,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0177,2026-11-18,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0178,2026-11-18,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0179,2026-11-18,Traunreut,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0180,2026-11-18,Übersee,Tops,Longsleeve,2,29.99,59.98
+ORD-0181,2026-11-18,Traunstein,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0182,2026-11-18,Traunreut,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0183,2026-11-18,Grassau,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0184,2026-11-18,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0185,2026-11-18,Traunreut,Accessories,Belt,1,24.99,24.99
+ORD-0186,2026-11-18,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0187,2026-11-19,Ruhpolding,Accessories,Scarf,2,29.99,59.98
+ORD-0188,2026-11-19,Grassau,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0189,2026-11-19,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0190,2026-11-19,Übersee,Accessories,Belt,1,24.99,24.99
+ORD-0191,2026-11-19,Traunreut,Tops,Blouse,1,39.99,39.99
+ORD-0192,2026-11-19,Seeon-Seebruck,Accessories,Belt,1,24.99,24.99
+ORD-0193,2026-11-19,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0194,2026-11-19,Übersee,Tops,Blouse,1,39.99,39.99
+ORD-0195,2026-11-19,Übersee,Tops,Blouse,1,39.99,39.99
+ORD-0196,2026-11-19,Chieming,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0197,2026-11-20,Seeon-Seebruck,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0198,2026-11-20,Traunreut,Knitwear,Cardigan,1,69.99,69.99
+ORD-0199,2026-11-20,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0200,2026-11-20,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0201,2026-11-20,Seeon-Seebruck,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0202,2026-11-20,Traunreut,Tops,Blouse,1,39.99,39.99
+ORD-0203,2026-11-20,Traunreut,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0204,2026-11-20,Ruhpolding,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0205,2026-11-20,Grassau,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0206,2026-11-20,Ruhpolding,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0207,2026-11-20,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0208,2026-11-20,Chieming,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0209,2026-11-20,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0210,2026-11-20,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0211,2026-11-20,Grassau,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0212,2026-11-20,Traunreut,Accessories,Scarf,1,29.99,29.99
+ORD-0213,2026-11-20,Ruhpolding,Tops,Longsleeve,1,29.99,29.99
+ORD-0214,2026-11-20,Chieming,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0215,2026-11-20,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0216,2026-11-21,Übersee,Tops,Blouse,2,39.99,79.98
+ORD-0217,2026-11-21,Ruhpolding,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0218,2026-11-21,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0219,2026-11-21,Seeon-Seebruck,Tops,Longsleeve,1,29.99,29.99
+ORD-0220,2026-11-21,Traunstein,Tops,Longsleeve,2,29.99,59.98
+ORD-0221,2026-11-21,Traunstein,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0222,2026-11-21,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0223,2026-11-21,Grassau,Tops,Blouse,2,39.99,79.98
+ORD-0224,2026-11-21,Prien am Chiemsee,Tops,Longsleeve,1,29.99,29.99
+ORD-0225,2026-11-21,Übersee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0226,2026-11-21,Prien am Chiemsee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0227,2026-11-21,Traunstein,Dresses & Skirts,Knitted Dress,2,79.99,159.98
+ORD-0228,2026-11-21,Traunreut,Outerwear,Fleece Jacket,3,79.99,239.97
+ORD-0229,2026-11-21,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0230,2026-11-21,Traunstein,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0231,2026-11-21,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0232,2026-11-21,Übersee,Accessories,Beanie,1,19.99,19.99
+ORD-0233,2026-11-21,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0234,2026-11-21,Chieming,Accessories,Scarf,2,29.99,59.98
+ORD-0235,2026-11-21,Traunreut,Accessories,Socks,1,9.99,9.99
+ORD-0236,2026-11-21,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0237,2026-11-21,Traunstein,Accessories,Belt,2,24.99,49.98
+ORD-0238,2026-11-21,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0239,2026-11-21,Chieming,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0240,2026-11-21,Traunreut,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0241,2026-11-21,Übersee,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0242,2026-11-21,Prien am Chiemsee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0243,2026-11-21,Grassau,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0244,2026-11-22,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0245,2026-11-22,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0246,2026-11-22,Ruhpolding,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0247,2026-11-22,Traunreut,Tops,Longsleeve,1,29.99,29.99
+ORD-0248,2026-11-22,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0249,2026-11-22,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0250,2026-11-22,Prien am Chiemsee,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0251,2026-11-22,Traunreut,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0252,2026-11-22,Traunreut,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0253,2026-11-22,Ruhpolding,Dresses & Skirts,Midi Dress,2,69.99,139.98
+ORD-0254,2026-11-23,Grassau,Accessories,Socks,1,9.99,9.99
+ORD-0255,2026-11-23,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0256,2026-11-23,Prien am Chiemsee,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0257,2026-11-23,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0258,2026-11-23,Übersee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0259,2026-11-23,Grassau,Accessories,Belt,1,24.99,24.99
+ORD-0260,2026-11-23,Chieming,Knitwear,Cardigan,1,69.99,69.99
+ORD-0261,2026-11-23,Traunreut,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0262,2026-11-23,Übersee,Accessories,Belt,2,24.99,49.98
+ORD-0263,2026-11-23,Traunstein,Tops,Blouse,4,39.99,159.96
+ORD-0264,2026-11-24,Ruhpolding,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0265,2026-11-24,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0266,2026-11-24,Chieming,Knitwear,Cardigan,1,69.99,69.99
+ORD-0267,2026-11-24,Seeon-Seebruck,Knitwear,Cardigan,1,69.99,69.99
+ORD-0268,2026-11-24,Prien am Chiemsee,Accessories,Beanie,1,19.99,19.99
+ORD-0269,2026-11-24,Seeon-Seebruck,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0270,2026-11-24,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0271,2026-11-24,Prien am Chiemsee,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0272,2026-11-24,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0273,2026-11-24,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0274,2026-11-24,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0275,2026-11-24,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0276,2026-11-24,Übersee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0277,2026-11-24,Prien am Chiemsee,Outerwear,Winter Coat,4,149.99,599.96
+ORD-0278,2026-11-25,Traunstein,Accessories,Socks,1,9.99,9.99
+ORD-0279,2026-11-25,Traunreut,Tops,Basic T-Shirt,2,19.99,39.98
+ORD-0280,2026-11-25,Seeon-Seebruck,Tops,Blouse,3,39.99,119.97
+ORD-0281,2026-11-25,Traunreut,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0282,2026-11-25,Chieming,Accessories,Scarf,1,29.99,29.99
+ORD-0283,2026-11-25,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0284,2026-11-25,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0285,2026-11-25,Grassau,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0286,2026-11-25,Traunstein,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0287,2026-11-25,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0288,2026-11-25,Seeon-Seebruck,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0289,2026-11-25,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0290,2026-11-25,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0291,2026-11-25,Grassau,Accessories,Socks,1,9.99,9.99
+ORD-0292,2026-11-25,Traunstein,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0293,2026-11-25,Seeon-Seebruck,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0294,2026-11-25,Prien am Chiemsee,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0295,2026-11-25,Ruhpolding,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0296,2026-11-25,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0297,2026-11-25,Ruhpolding,Accessories,Scarf,1,29.99,29.99
+ORD-0298,2026-11-25,Traunreut,Accessories,Belt,2,24.99,49.98
+ORD-0299,2026-11-25,Seeon-Seebruck,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0300,2026-11-25,Übersee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0301,2026-11-26,Chieming,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0302,2026-11-26,Traunreut,Bottoms,Corduroy Pants,3,64.99,194.97
+ORD-0303,2026-11-26,Traunreut,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0304,2026-11-26,Traunreut,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0305,2026-11-26,Grassau,Tops,Blouse,1,39.99,39.99
+ORD-0306,2026-11-26,Traunstein,Knitwear,Cardigan,3,69.99,209.97
+ORD-0307,2026-11-26,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0308,2026-11-26,Traunstein,Tops,Longsleeve,1,29.99,29.99
+ORD-0309,2026-11-26,Prien am Chiemsee,Knitwear,Cardigan,2,69.99,139.98
+ORD-0310,2026-11-26,Chieming,Accessories,Scarf,2,29.99,59.98
+ORD-0311,2026-11-26,Traunreut,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0312,2026-11-26,Traunreut,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0313,2026-11-26,Seeon-Seebruck,Tops,Longsleeve,1,29.99,29.99
+ORD-0314,2026-11-26,Prien am Chiemsee,Tops,Longsleeve,1,29.99,29.99
+ORD-0315,2026-11-26,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0316,2026-11-26,Chieming,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0317,2026-11-27,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0318,2026-11-27,Prien am Chiemsee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0319,2026-11-27,Prien am Chiemsee,Knitwear,Cardigan,2,69.99,139.98
+ORD-0320,2026-11-27,Traunstein,Accessories,Beanie,1,19.99,19.99
+ORD-0321,2026-11-27,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0322,2026-11-27,Traunreut,Tops,Blouse,1,39.99,39.99
+ORD-0323,2026-11-27,Grassau,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0324,2026-11-27,Traunreut,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0325,2026-11-27,Prien am Chiemsee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0326,2026-11-27,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0327,2026-11-27,Prien am Chiemsee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0328,2026-11-27,Traunstein,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0329,2026-11-27,Übersee,Knitwear,Cardigan,2,69.99,139.98
+ORD-0330,2026-11-27,Prien am Chiemsee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0331,2026-11-27,Übersee,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0332,2026-11-27,Übersee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0333,2026-11-27,Ruhpolding,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0334,2026-11-27,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0335,2026-11-27,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0336,2026-11-27,Chieming,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0337,2026-11-27,Traunreut,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0338,2026-11-27,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0339,2026-11-27,Prien am Chiemsee,Accessories,Socks,2,9.99,19.98
+ORD-0340,2026-11-27,Grassau,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0341,2026-11-27,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0342,2026-11-27,Seeon-Seebruck,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0343,2026-11-28,Übersee,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0344,2026-11-28,Chieming,Knitwear,Cardigan,1,69.99,69.99
+ORD-0345,2026-11-28,Ruhpolding,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0346,2026-11-28,Seeon-Seebruck,Knitwear,Cardigan,2,69.99,139.98
+ORD-0347,2026-11-28,Seeon-Seebruck,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0348,2026-11-28,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0349,2026-11-28,Traunreut,Tops,Blouse,1,39.99,39.99
+ORD-0350,2026-11-28,Traunreut,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0351,2026-11-28,Traunstein,Knitwear,Wool Jumper,2,79.99,159.98
+ORD-0352,2026-11-28,Übersee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0353,2026-11-28,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0354,2026-11-28,Chieming,Accessories,Socks,1,9.99,9.99
+ORD-0355,2026-11-28,Seeon-Seebruck,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0356,2026-11-28,Übersee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0357,2026-11-28,Übersee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0358,2026-11-28,Grassau,Accessories,Scarf,1,29.99,29.99
+ORD-0359,2026-11-28,Prien am Chiemsee,Accessories,Beanie,4,19.99,79.96
+ORD-0360,2026-11-28,Chieming,Bottoms,Corduroy Pants,3,64.99,194.97
+ORD-0361,2026-11-28,Ruhpolding,Accessories,Beanie,1,19.99,19.99
+ORD-0362,2026-11-28,Seeon-Seebruck,Accessories,Belt,1,24.99,24.99
+ORD-0363,2026-11-28,Traunstein,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0364,2026-11-28,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0365,2026-11-28,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0366,2026-11-28,Traunreut,Tops,Longsleeve,2,29.99,59.98
+ORD-0367,2026-11-29,Ruhpolding,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0368,2026-11-29,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0369,2026-11-29,Traunreut,Outerwear,Winter Coat,3,149.99,449.97
+ORD-0370,2026-11-29,Traunstein,Accessories,Beanie,1,19.99,19.99
+ORD-0371,2026-11-29,Übersee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0372,2026-11-30,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0373,2026-11-30,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0374,2026-11-30,Ruhpolding,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0375,2026-11-30,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0376,2026-11-30,Übersee,Accessories,Socks,1,9.99,9.99
+ORD-0377,2026-11-30,Chieming,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0378,2026-11-30,Übersee,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0379,2026-11-30,Traunstein,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0380,2026-11-30,Chieming,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0381,2026-11-30,Traunstein,Tops,Blouse,2,39.99,79.98
+ORD-0382,2026-11-30,Traunreut,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0383,2026-11-30,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0384,2026-11-30,Traunreut,Accessories,Socks,2,9.99,19.98
+ORD-0385,2026-11-30,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0386,2026-11-30,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0387,2026-11-30,Traunstein,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0388,2026-11-30,Seeon-Seebruck,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0389,2026-12-01,Traunreut,Accessories,Beanie,3,19.99,59.97
+ORD-0390,2026-12-01,Übersee,Knitwear,Knitted Sweater,2,59.99,119.98
+ORD-0391,2026-12-01,Chieming,Accessories,Socks,1,9.99,9.99
+ORD-0392,2026-12-01,Ruhpolding,Knitwear,Cardigan,1,69.99,69.99
+ORD-0393,2026-12-01,Grassau,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0394,2026-12-01,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0395,2026-12-01,Seeon-Seebruck,Accessories,Beanie,1,19.99,19.99
+ORD-0396,2026-12-01,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0397,2026-12-01,Traunstein,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0398,2026-12-01,Traunstein,Tops,Blouse,2,39.99,79.98
+ORD-0399,2026-12-01,Chieming,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0400,2026-12-01,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0401,2026-12-01,Traunstein,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0402,2026-12-01,Traunreut,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0403,2026-12-01,Seeon-Seebruck,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0404,2026-12-01,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0405,2026-12-01,Chieming,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0406,2026-12-02,Prien am Chiemsee,Accessories,Scarf,1,29.99,29.99
+ORD-0407,2026-12-02,Chieming,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0408,2026-12-02,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0409,2026-12-02,Übersee,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0410,2026-12-02,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0411,2026-12-02,Grassau,Tops,Blouse,1,39.99,39.99
+ORD-0412,2026-12-02,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0413,2026-12-02,Traunreut,Tops,Longsleeve,3,29.99,89.97
+ORD-0414,2026-12-02,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0415,2026-12-02,Traunstein,Tops,Longsleeve,2,29.99,59.98
+ORD-0416,2026-12-02,Prien am Chiemsee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0417,2026-12-02,Traunstein,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0418,2026-12-02,Traunstein,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0419,2026-12-03,Chieming,Tops,Longsleeve,1,29.99,29.99
+ORD-0420,2026-12-03,Traunstein,Tops,Basic T-Shirt,3,19.99,59.97
+ORD-0421,2026-12-03,Ruhpolding,Accessories,Socks,2,9.99,19.98
+ORD-0422,2026-12-03,Traunreut,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0423,2026-12-03,Ruhpolding,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0424,2026-12-03,Traunreut,Knitwear,Cardigan,1,69.99,69.99
+ORD-0425,2026-12-03,Grassau,Tops,Blouse,1,39.99,39.99
+ORD-0426,2026-12-03,Traunstein,Accessories,Belt,1,24.99,24.99
+ORD-0427,2026-12-03,Traunreut,Accessories,Scarf,1,29.99,29.99
+ORD-0428,2026-12-03,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0429,2026-12-03,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0430,2026-12-03,Übersee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0431,2026-12-03,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0432,2026-12-04,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0433,2026-12-04,Seeon-Seebruck,Bottoms,Corduroy Pants,4,64.99,259.96
+ORD-0434,2026-12-04,Ruhpolding,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0435,2026-12-04,Ruhpolding,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0436,2026-12-04,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0437,2026-12-04,Chieming,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0438,2026-12-04,Traunreut,Accessories,Socks,1,9.99,9.99
+ORD-0439,2026-12-04,Prien am Chiemsee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0440,2026-12-04,Ruhpolding,Accessories,Beanie,1,19.99,19.99
+ORD-0441,2026-12-04,Traunstein,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0442,2026-12-04,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0443,2026-12-04,Seeon-Seebruck,Knitwear,Cardigan,1,69.99,69.99
+ORD-0444,2026-12-04,Traunstein,Knitwear,Knitted Sweater,4,59.99,239.96
+ORD-0445,2026-12-04,Grassau,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0446,2026-12-04,Prien am Chiemsee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0447,2026-12-04,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0448,2026-12-04,Prien am Chiemsee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0449,2026-12-04,Chieming,Accessories,Beanie,2,19.99,39.98
+ORD-0450,2026-12-04,Traunreut,Tops,Blouse,2,39.99,79.98
+ORD-0451,2026-12-04,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0452,2026-12-04,Chieming,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0453,2026-12-04,Übersee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0454,2026-12-04,Prien am Chiemsee,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0455,2026-12-04,Prien am Chiemsee,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0456,2026-12-04,Übersee,Accessories,Belt,1,24.99,24.99
+ORD-0457,2026-12-04,Traunreut,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0458,2026-12-04,Traunstein,Accessories,Beanie,1,19.99,19.99
+ORD-0459,2026-12-04,Seeon-Seebruck,Tops,Blouse,2,39.99,79.98
+ORD-0460,2026-12-04,Prien am Chiemsee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0461,2026-12-05,Traunreut,Accessories,Socks,1,9.99,9.99
+ORD-0462,2026-12-05,Ruhpolding,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0463,2026-12-05,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0464,2026-12-05,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0465,2026-12-05,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0466,2026-12-05,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0467,2026-12-05,Traunreut,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0468,2026-12-05,Traunstein,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0469,2026-12-05,Prien am Chiemsee,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0470,2026-12-05,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0471,2026-12-05,Seeon-Seebruck,Outerwear,Fleece Jacket,2,79.99,159.98
+ORD-0472,2026-12-05,Traunstein,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0473,2026-12-05,Traunstein,Knitwear,Cardigan,1,69.99,69.99
+ORD-0474,2026-12-05,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0475,2026-12-05,Traunreut,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0476,2026-12-05,Prien am Chiemsee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0477,2026-12-05,Prien am Chiemsee,Accessories,Belt,2,24.99,49.98
+ORD-0478,2026-12-05,Grassau,Accessories,Socks,1,9.99,9.99
+ORD-0479,2026-12-05,Prien am Chiemsee,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0480,2026-12-05,Traunstein,Accessories,Scarf,1,29.99,29.99
+ORD-0481,2026-12-05,Ruhpolding,Knitwear,Cardigan,1,69.99,69.99
+ORD-0482,2026-12-05,Prien am Chiemsee,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0483,2026-12-05,Chieming,Knitwear,Cardigan,1,69.99,69.99
+ORD-0484,2026-12-05,Übersee,Tops,Blouse,1,39.99,39.99
+ORD-0485,2026-12-05,Übersee,Tops,Blouse,1,39.99,39.99
+ORD-0486,2026-12-06,Traunstein,Knitwear,Cardigan,2,69.99,139.98
+ORD-0487,2026-12-06,Traunstein,Dresses & Skirts,Knitted Dress,1,79.99,79.99
+ORD-0488,2026-12-06,Übersee,Knitwear,Cardigan,1,69.99,69.99
+ORD-0489,2026-12-06,Traunreut,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0490,2026-12-06,Chieming,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0491,2026-12-06,Seeon-Seebruck,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0492,2026-12-06,Chieming,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0493,2026-12-06,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0494,2026-12-06,Ruhpolding,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0495,2026-12-06,Prien am Chiemsee,Bottoms,Wide Leg Trousers,3,59.99,179.97
+ORD-0496,2026-12-07,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0497,2026-12-07,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0498,2026-12-07,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0499,2026-12-07,Prien am Chiemsee,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0500,2026-12-07,Seeon-Seebruck,Accessories,Beanie,1,19.99,19.99
+ORD-0501,2026-12-07,Übersee,Tops,Longsleeve,1,29.99,29.99
+ORD-0502,2026-12-07,Prien am Chiemsee,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0503,2026-12-07,Traunstein,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0504,2026-12-07,Ruhpolding,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0505,2026-12-07,Übersee,Outerwear,Winter Coat,2,149.99,299.98
+ORD-0506,2026-12-07,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0507,2026-12-07,Ruhpolding,Accessories,Scarf,2,29.99,59.98
+ORD-0508,2026-12-07,Traunstein,Tops,Blouse,1,39.99,39.99
+ORD-0509,2026-12-07,Prien am Chiemsee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0510,2026-12-07,Übersee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0511,2026-12-07,Grassau,Dresses & Skirts,Midi Dress,1,69.99,69.99
+ORD-0512,2026-12-08,Traunreut,Bottoms,Wide Leg Trousers,1,59.99,59.99
+ORD-0513,2026-12-08,Ruhpolding,Knitwear,Cardigan,1,69.99,69.99
+ORD-0514,2026-12-08,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0515,2026-12-08,Grassau,Knitwear,Cardigan,1,69.99,69.99
+ORD-0516,2026-12-08,Traunreut,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0517,2026-12-08,Prien am Chiemsee,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0518,2026-12-08,Prien am Chiemsee,Tops,Blouse,1,39.99,39.99
+ORD-0519,2026-12-08,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0520,2026-12-08,Chieming,Bottoms,Corduroy Pants,2,64.99,129.98
+ORD-0521,2026-12-08,Traunstein,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0522,2026-12-08,Grassau,Knitwear,Cardigan,1,69.99,69.99
+ORD-0523,2026-12-08,Grassau,Accessories,Socks,1,9.99,9.99
+ORD-0524,2026-12-08,Traunreut,Accessories,Socks,1,9.99,9.99
+ORD-0525,2026-12-08,Traunstein,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0526,2026-12-08,Prien am Chiemsee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0527,2026-12-08,Traunreut,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0528,2026-12-08,Traunstein,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0529,2026-12-08,Prien am Chiemsee,Tops,Blouse,2,39.99,79.98
+ORD-0530,2026-12-08,Traunreut,Dresses & Skirts,Midi Dress,2,69.99,139.98
+ORD-0531,2026-12-08,Grassau,Tops,Longsleeve,1,29.99,29.99
+ORD-0532,2026-12-08,Traunstein,Outerwear,Puffer Jacket,2,119.99,239.98
+ORD-0533,2026-12-08,Seeon-Seebruck,Knitwear,Knitted Sweater,1,59.99,59.99
+ORD-0534,2026-12-08,Übersee,Outerwear,Winter Coat,1,149.99,149.99
+ORD-0535,2026-12-08,Prien am Chiemsee,Outerwear,Fleece Jacket,1,79.99,79.99
+ORD-0536,2026-12-08,Grassau,Bottoms,Straight Leg Jeans,2,69.99,139.98
+ORD-0537,2026-12-08,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0538,2026-12-08,Traunreut,Knitwear,Wool Jumper,1,79.99,79.99
+ORD-0539,2026-12-08,Übersee,Accessories,Beanie,1,19.99,19.99
+ORD-0540,2026-12-08,Grassau,Knitwear,Knitted Sweater,4,59.99,239.96
+ORD-0541,2026-12-08,Übersee,Tops,Basic T-Shirt,1,19.99,19.99
+ORD-0542,2026-12-08,Traunstein,Dresses & Skirts,Midi Skirt,1,49.99,49.99
+ORD-0543,2026-12-08,Traunreut,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0544,2026-12-08,Übersee,Bottoms,Straight Leg Jeans,1,69.99,69.99
+ORD-0545,2026-12-08,Traunreut,Outerwear,Puffer Jacket,1,119.99,119.99
+ORD-0546,2026-12-08,Seeon-Seebruck,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0547,2026-12-08,Traunstein,Bottoms,Corduroy Pants,1,64.99,64.99
+ORD-0548,2026-12-08,Grassau,Bottoms,Straight Leg Jeans,3,69.99,209.97
+ORD-0549,2026-12-08,Prien am Chiemsee,Bottoms,Wide Leg Trousers,2,59.99,119.98
+ORD-0550,2026-12-08,Übersee,Bottoms,Corduroy Pants,2,64.99,129.98
