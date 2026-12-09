@@ -90,7 +90,8 @@ st.caption("Yesterday's sales by clothing category")
 
 st.bar_chart(
     category_revenue,
-    color="#849477"
+    color="#849477",
+    horizontal=True
 )
 
 st.divider()
